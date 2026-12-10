@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### 2026-12-10
+
+- docs: adopt repo-guides 4.0.0, replacing the frozen repo-docs: `Guide:` line in `CONTEXT.md`; new `AGENTS.md` (instructions template v6) pins every MUST conduct rule of the dev profile; ADR 0001's language exception becomes `Overrides: docs.language` (one debug record stays in Chinese as written); `CLAUDE.md` is the single line `@AGENTS.md`
+
 ### 2026-11-20
 
 - docs: rename `README.MD` → `README.md` (fixes `readme = "README.md"` on case-sensitive builds; `setup.py`, `MANIFEST.in` updated)
