@@ -1,7 +1,7 @@
-<!-- repo-guides template instructions v6 @4.0.0 -->
+<!-- repo-guides template instructions v7 @5.0.0 -->
 # AGENTS — ffmpeg_toolkit
 
-Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 4.0.0, Profile: dev.
+Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 5.0.0, Profile: dev.
 Follow the conduct of that profile (`repo-guides` skill, references/profiles/dev.md).
 User-level instructions win a contradiction with this file, except for `conduct.no-destroy`,
 `conduct.no-secrets`, `conduct.backup-outside-git`, and `ops.remote-gate`: there the stricter applies.
