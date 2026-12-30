@@ -3,7 +3,7 @@
 Entry point for all documentation. Root-level files (`README.md`, `CHANGELOG.md`, `LICENSE`)
 stay here; everything else lives under `docs/`.
 
-Guide: repo-guides 5.11.0
+Guide: repo-guides 5.13.0
 Profile: dev
 VCS: git
 
